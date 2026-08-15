@@ -1,0 +1,2431 @@
+<!--
+  Photography credits (Unsplash License — free to use, no attribution required,
+  credited here for reference only):
+  - Pedro Pulido, "Silhouettes of a couple looking at each other at sunset"
+  - Taisiia Stupak, "Woman holding camera in field during daytime"
+  - Ben Atkins, "A newly married couple walking down the aisle"
+  - Chermiti Mohamed, "A bride and groom kissing on the beach"
+  - Adam Cheek, "A couple embraces under a weeping willow tree"
+  Remaining image slots (portraits, fashion, events, testimonials, some
+  Instagram tiles) are still graded gradient placeholders — swap the
+  data-img filename or add a background-image the same way once real
+  client photography or commissioned AI images are ready.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elowen Marsh — Fine Art Wedding &amp; Portrait Photography | London</title>
+<meta name="description" content="Elowen Marsh is a fine art wedding and portrait photographer based in London, capturing timeless, cinematic stories for couples and individuals across the UK and beyond.">
+<meta name="keywords" content="wedding photographer London, fine art photography, portrait photographer, cinematic wedding photography">
+<meta property="og:title" content="Elowen Marsh — Fine Art Wedding &amp; Portrait Photography">
+<meta property="og:description" content="Capturing stories. Creating timeless memories. Fine art wedding and portrait photography based in London.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#080808">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   ELOWEN MARSH — FINE ART PHOTOGRAPHY
+   Design tokens
+   ============================================================ */
+:root{
+  --ink:#080808;
+  --charcoal:#111111;
+  --charcoal-2:#161514;
+  --ivory:#F5F2EC;
+  --ivory-dim:#DCD6C9;
+  --gold:#C9A96E;
+  --gold-soft:#B99C67;
+  --stone:#9A9A9A;
+  --line:rgba(245,242,236,0.12);
+  --line-soft:rgba(245,242,236,0.07);
+
+  --display: 'Cormorant Garamond', serif;
+  --sans: 'Jost', sans-serif;
+
+  --ease: cubic-bezier(0.65,0,0.15,1);
+  --ease-out: cubic-bezier(0.19,1,0.22,1);
+
+  --container: 1360px;
+  --gutter: clamp(24px, 5vw, 80px);
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--ivory);
+  font-family:var(--sans);
+  font-weight:300;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;background:none;border:none;color:inherit;}
+input,textarea,select{font-family:inherit;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4,p{margin:0;}
+
+::selection{background:var(--gold);color:var(--ink);}
+
+:focus-visible{
+  outline:1px solid var(--gold);
+  outline-offset:4px;
+}
+
+.container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:0 var(--gutter);
+}
+
+.eyebrow{
+  font-family:var(--sans);
+  font-size:11px;
+  letter-spacing:0.32em;
+  text-transform:uppercase;
+  color:var(--gold);
+  font-weight:500;
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+}
+.eyebrow::before{
+  content:'';
+  width:28px;
+  height:1px;
+  background:var(--gold);
+  display:inline-block;
+}
+
+.section-head{
+  max-width:640px;
+  margin-bottom:64px;
+}
+.section-head h2{
+  font-family:var(--display);
+  font-weight:400;
+  font-size:clamp(34px, 4.6vw, 58px);
+  line-height:1.08;
+  color:var(--ivory);
+  margin-top:18px;
+  letter-spacing:0.01em;
+}
+.section-head p{
+  margin-top:20px;
+  color:var(--stone);
+  font-size:16px;
+  line-height:1.7;
+  max-width:480px;
+}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+.section-head.center p{margin-left:auto;margin-right:auto;}
+.section-head.center .eyebrow::before{display:none;}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding:17px 34px;
+  font-size:11px;
+  letter-spacing:0.24em;
+  text-transform:uppercase;
+  font-weight:500;
+  border:1px solid var(--ivory);
+  color:var(--ivory);
+  position:relative;
+  overflow:hidden;
+  transition:color .5s var(--ease), border-color .5s var(--ease);
+  white-space:nowrap;
+}
+.btn::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:var(--ivory);
+  transform:translateY(101%);
+  transition:transform .5s var(--ease);
+  z-index:-1;
+}
+.btn:hover{color:var(--ink);}
+.btn:hover::before{transform:translateY(0);}
+.btn.gold{border-color:var(--gold);color:var(--ink);background:var(--gold);}
+.btn.gold::before{background:var(--ivory);}
+.btn.gold:hover{color:var(--ink);}
+.btn.ghost{border-color:var(--line);color:var(--ivory);}
+.btn.ghost::before{background:var(--gold);}
+.btn.ghost:hover{color:var(--ink);border-color:var(--gold);}
+.btn svg{width:14px;height:14px;transition:transform .4s var(--ease);}
+.btn:hover svg{transform:translateX(4px);}
+
+/* ---------- photographic placeholder plates ----------
+   No external image host is reachable in this environment, so
+   portfolio/photo slots render as graded gradient "plates" with
+   a film-grain overlay instead of broken <img> tags. Every plate
+   is a single .plate element — swap the background-image (or
+   drop in a real <img>) per data-img value to go live. */
+.plate{
+  position:relative;
+  width:100%;
+  height:100%;
+  background-size:cover;
+  background-position:center;
+  overflow:hidden;
+  isolation:isolate;
+}
+.plate::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,0.05), transparent 40%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.06) 0px, transparent 1px, transparent 2px);
+  mix-blend-mode:overlay;
+  pointer-events:none;
+}
+.plate span.tag{
+  position:absolute;
+  bottom:14px;
+  left:14px;
+  font-size:9px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:rgba(245,242,236,0.55);
+  z-index:2;
+  font-family:var(--sans);
+  pointer-events:none;
+}
+
+.plate--dusk{background-image:linear-gradient(155deg,#2b2420 0%,#4a3a2c 35%,#8a6a45 62%,#c9a96e 100%);}
+.plate--portrait{background-image:linear-gradient(160deg,#1c1a1c 0%,#3a2f2a 45%,#6b5240 78%,#a4805c 100%);}
+.plate--fashion{background-image:linear-gradient(150deg,#0e0e10 0%,#2a2622 40%,#4c463c 70%,#78705d 100%);}
+.plate--couple{background-image:linear-gradient(160deg,#181614 0%,#33291f 40%,#6e5738 75%,#b6935f 100%);}
+.plate--event{background-image:linear-gradient(150deg,#0d0d0d 0%,#26211b 45%,#4d4030 75%,#8c744e 100%);}
+.plate--cinematic{background-image:linear-gradient(160deg,#111013 0%,#241f1c 35%,#453a2d 68%,#8a7048 100%);}
+.plate--bw{background-image:linear-gradient(160deg,#0a0a0a 0%,#2b2b2b 45%,#565656 78%,#8f8f8f 100%);filter:grayscale(1);}
+.plate--warm{background-image:linear-gradient(150deg,#171310 0%,#3a2c1e 40%,#7a5c37 72%,#c9a96e 100%);}
+
+/* ============================================================
+   Grain overlay (ambient, page-wide)
+   ============================================================ */
+.grain{
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  pointer-events:none;
+  opacity:0.035;
+  mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ============================================================
+   Custom cursor (desktop only)
+   ============================================================ */
+.cursor-dot{
+  position:fixed;
+  top:0;left:0;
+  width:8px;height:8px;
+  background:var(--gold);
+  border-radius:50%;
+  pointer-events:none;
+  z-index:10000;
+  transform:translate(-50%,-50%);
+  transition:opacity .3s ease;
+  mix-blend-mode:difference;
+}
+.cursor-ring{
+  position:fixed;
+  top:0;left:0;
+  width:46px;height:46px;
+  border:1px solid rgba(245,242,236,0.5);
+  border-radius:50%;
+  pointer-events:none;
+  z-index:10000;
+  transform:translate(-50%,-50%);
+  transition:width .35s var(--ease-out), height .35s var(--ease-out), opacity .3s ease, border-color .35s ease;
+  display:flex;align-items:center;justify-content:center;
+}
+.cursor-ring span{
+  font-size:10px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  opacity:0;
+  transition:opacity .3s ease;
+  color:var(--ivory);
+  white-space:nowrap;
+}
+.cursor-ring.view{width:84px;height:84px;border-color:var(--gold);background:rgba(8,8,8,0.35);backdrop-filter:blur(2px);}
+.cursor-ring.view span{opacity:1;}
+@media (hover:none), (max-width:900px){
+  .cursor-dot,.cursor-ring{display:none;}
+}
+
+/* ============================================================
+   Navigation
+   ============================================================ */
+.nav{
+  position:fixed;
+  top:0;left:0;right:0;
+  z-index:1000;
+  padding:28px var(--gutter);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  transition:padding .5s var(--ease), background .5s var(--ease), border-color .5s var(--ease), backdrop-filter .5s var(--ease);
+  border-bottom:1px solid transparent;
+}
+.nav.scrolled{
+  padding:18px var(--gutter);
+  background:rgba(8,8,8,0.72);
+  backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line-soft);
+}
+.nav-logo{
+  font-family:var(--display);
+  font-size:24px;
+  letter-spacing:0.06em;
+  font-weight:500;
+  color:var(--ivory);
+}
+.nav-logo em{font-style:italic;color:var(--gold);font-weight:400;}
+.nav-links{
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+.nav-links a{
+  font-size:12px;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--ivory-dim);
+  position:relative;
+  padding-bottom:4px;
+}
+.nav-links a::after{
+  content:'';
+  position:absolute;
+  left:0;bottom:0;
+  width:0;height:1px;
+  background:var(--gold);
+  transition:width .4s var(--ease);
+}
+.nav-links a:hover{color:var(--ivory);}
+.nav-links a:hover::after{width:100%;}
+.nav-right{display:flex;align-items:center;gap:32px;}
+.nav-cta{
+  padding:12px 26px;
+  font-size:11px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  transition:all .4s var(--ease);
+  font-weight:500;
+}
+.nav-cta:hover{background:var(--gold);color:var(--ink);}
+.nav-burger{
+  display:none;
+  flex-direction:column;
+  gap:6px;
+  width:28px;
+  z-index:1200;
+  position:relative;
+}
+.nav-burger span{
+  height:1px;
+  background:var(--ivory);
+  width:100%;
+  transition:transform .4s var(--ease), opacity .3s ease;
+}
+.nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-burger.open span:nth-child(2){opacity:0;}
+.nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+.mobile-menu{
+  position:fixed;
+  inset:0;
+  background:var(--ink);
+  z-index:1100;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:28px;
+  transform:translateY(-100%);
+  transition:transform .6s var(--ease);
+}
+.mobile-menu.open{transform:translateY(0);}
+.mobile-menu a{
+  font-family:var(--display);
+  font-size:34px;
+  color:var(--ivory);
+  font-weight:400;
+}
+.mobile-menu .nav-cta{margin-top:20px;}
+
+@media (max-width:900px){
+  .nav-links,.nav-right .nav-cta{display:none;}
+  .nav-burger{display:flex;}
+}
+
+/* ============================================================
+   Hero
+   ============================================================ */
+.hero{
+  position:relative;
+  height:100svh;
+  min-height:560px;
+  display:flex;
+  align-items:flex-end;
+  overflow:hidden;
+  background:var(--ink);
+}
+.hero-media{
+  position:absolute;
+  inset:0;
+  z-index:0;
+}
+.hero-media .plate{
+  animation:heroZoom 22s var(--ease-out) forwards;
+}
+@keyframes heroZoom{
+  from{transform:scale(1.12);}
+  to{transform:scale(1);}
+}
+.hero-media::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg, rgba(8,8,8,0.15) 0%, rgba(8,8,8,0.15) 40%, rgba(8,8,8,0.55) 78%, rgba(8,8,8,0.92) 100%);
+  z-index:1;
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  width:100%;
+  padding:0 var(--gutter) 96px;
+}
+.hero-eyebrow{
+  opacity:0;
+  animation:fadeUp 1s var(--ease-out) 0.4s forwards;
+  font-size:12px;
+  letter-spacing:0.34em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:22px;
+  display:block;
+}
+.hero-title{
+  font-family:var(--display);
+  font-weight:300;
+  font-size:clamp(52px, 9.5vw, 132px);
+  line-height:0.98;
+  letter-spacing:0.01em;
+  color:var(--ivory);
+  opacity:0;
+  animation:fadeUp 1.1s var(--ease-out) 0.6s forwards;
+}
+.hero-title em{font-style:italic;color:var(--gold);}
+.hero-sub{
+  margin-top:26px;
+  font-size:clamp(15px,1.6vw,18px);
+  color:var(--ivory-dim);
+  font-weight:300;
+  letter-spacing:0.02em;
+  max-width:420px;
+  opacity:0;
+  animation:fadeUp 1s var(--ease-out) 0.85s forwards;
+}
+.hero-actions{
+  margin-top:44px;
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+  opacity:0;
+  animation:fadeUp 1s var(--ease-out) 1.05s forwards;
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(26px);}
+  to{opacity:1;transform:translateY(0);}
+}
+.scroll-cue{
+  position:absolute;
+  right:var(--gutter);
+  bottom:40px;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--ivory-dim);
+  font-size:10px;
+  letter-spacing:0.28em;
+  text-transform:uppercase;
+  opacity:0;
+  animation:fadeUp 1s var(--ease-out) 1.3s forwards;
+  writing-mode:vertical-rl;
+}
+.scroll-cue .line{
+  width:1px;
+  height:52px;
+  background:linear-gradient(180deg,var(--gold),transparent);
+  position:relative;
+  writing-mode:horizontal-tb;
+}
+.scroll-cue .line::after{
+  content:'';
+  position:absolute;
+  top:0;left:-1.5px;
+  width:4px;height:4px;
+  border-radius:50%;
+  background:var(--gold);
+  animation:cueMove 2.2s ease-in-out infinite;
+}
+@keyframes cueMove{
+  0%{top:0;opacity:1;}
+  90%{opacity:1;}
+  100%{top:100%;opacity:0;}
+}
+@media (max-width:600px){
+  .scroll-cue{display:none;}
+}
+
+/* ============================================================
+   Reveal-on-scroll utility
+   ============================================================ */
+.reveal{
+  opacity:0;
+  transform:translateY(36px);
+  transition:opacity 1s var(--ease-out), transform 1s var(--ease-out);
+}
+.reveal.in{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:0.1s;}
+.reveal-delay-2{transition-delay:0.2s;}
+.reveal-delay-3{transition-delay:0.3s;}
+.reveal-delay-4{transition-delay:0.4s;}
+
+/* ============================================================
+   Section base
+   ============================================================ */
+section{
+  position:relative;
+  padding:140px 0;
+}
+@media (max-width:700px){
+  section{padding:88px 0;}
+}
+.section-tight{padding-top:0;}
+
+/* ============================================================
+   About
+   ============================================================ */
+.about{
+  background:var(--charcoal);
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:0.85fr 1.15fr;
+  gap:clamp(40px,6vw,110px);
+  align-items:center;
+}
+.about-portrait{
+  position:relative;
+  aspect-ratio:4/5;
+  overflow:hidden;
+}
+.about-portrait .frame{
+  position:absolute;
+  inset:-18px;
+  border:1px solid var(--line);
+  z-index:2;
+  pointer-events:none;
+}
+.about-copy .eyebrow{margin-bottom:20px;}
+.about-copy h2{
+  font-family:var(--display);
+  font-size:clamp(32px,3.6vw,46px);
+  font-weight:400;
+  line-height:1.15;
+  font-style:italic;
+  color:var(--ivory);
+  margin-bottom:28px;
+}
+.about-copy p.lede{
+  font-size:17px;
+  line-height:1.85;
+  color:var(--ivory-dim);
+  font-weight:300;
+  margin-bottom:22px;
+}
+.about-copy p.body{
+  font-size:15px;
+  line-height:1.9;
+  color:var(--stone);
+  margin-bottom:0;
+  max-width:520px;
+}
+.about-meta{
+  display:flex;
+  gap:40px;
+  margin-top:34px;
+  padding-top:34px;
+  border-top:1px solid var(--line);
+  flex-wrap:wrap;
+}
+.about-meta div{font-size:12px;letter-spacing:0.05em;}
+.about-meta .label{color:var(--stone);text-transform:uppercase;letter-spacing:0.14em;font-size:10px;margin-bottom:6px;}
+.about-meta .value{color:var(--ivory);font-family:var(--display);font-size:18px;font-style:italic;}
+
+.stats{
+  margin-top:80px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+.stat{
+  background:var(--charcoal);
+  padding:44px 24px;
+  text-align:center;
+}
+.stat .num{
+  font-family:var(--display);
+  font-size:clamp(38px,4.4vw,58px);
+  font-weight:400;
+  color:var(--gold);
+  line-height:1;
+}
+.stat .num::after{content:'+';}
+.stat .label{
+  margin-top:12px;
+  font-size:11px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--stone);
+}
+@media (max-width:900px){
+  .about-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+
+/* ============================================================
+   Portfolio
+   ============================================================ */
+.portfolio{background:var(--ink);}
+.portfolio-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:40px;
+  margin-bottom:56px;
+  flex-wrap:wrap;
+}
+.filters{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+.filter-btn{
+  padding:10px 20px;
+  font-size:11px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--stone);
+  border:1px solid var(--line);
+  transition:all .35s var(--ease);
+}
+.filter-btn:hover{color:var(--ivory);border-color:var(--ivory-dim);}
+.filter-btn.active{color:var(--ink);background:var(--gold);border-color:var(--gold);}
+
+.masonry{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  grid-auto-rows:14px;
+  gap:16px;
+}
+.g-item{
+  position:relative;
+  overflow:hidden;
+  cursor:pointer;
+  grid-column:span 3;
+}
+.g-item.tall{grid-row:span 22;}
+.g-item.mid{grid-row:span 16;}
+.g-item.wide{grid-column:span 6;grid-row:span 18;}
+.g-item .plate{transition:transform 1s var(--ease-out);}
+.g-item:hover .plate{transform:scale(1.06);}
+.g-item::before{
+  content:'';
+  position:absolute;inset:0;
+  background:linear-gradient(180deg, rgba(8,8,8,0) 45%, rgba(8,8,8,0.85) 100%);
+  opacity:0;
+  transition:opacity .5s var(--ease);
+  z-index:1;
+}
+.g-item:hover::before{opacity:1;}
+.g-caption{
+  position:absolute;
+  left:26px;bottom:24px;right:26px;
+  z-index:2;
+  transform:translateY(14px);
+  opacity:0;
+  transition:all .5s var(--ease);
+}
+.g-item:hover .g-caption{transform:translateY(0);opacity:1;}
+.g-caption .cat{
+  font-size:10px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+.g-caption .title{
+  font-family:var(--display);
+  font-size:22px;
+  font-style:italic;
+  color:var(--ivory);
+  margin-top:6px;
+}
+
+@media (max-width:900px){
+  .masonry{grid-template-columns:repeat(2,1fr);}
+  .g-item{grid-column:span 2 !important;grid-row:span 16 !important;}
+}
+
+/* Lightbox */
+.lightbox{
+  position:fixed;inset:0;
+  background:rgba(8,8,8,0.97);
+  z-index:2000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .5s var(--ease);
+}
+.lightbox.open{opacity:1;visibility:visible;}
+.lightbox-inner{
+  width:min(1100px,88vw);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.lightbox-frame{
+  width:100%;
+  aspect-ratio:16/10;
+  position:relative;
+  overflow:hidden;
+}
+.lightbox-meta{
+  display:flex;
+  justify-content:space-between;
+  width:100%;
+  margin-top:22px;
+}
+.lightbox-meta .cat{color:var(--gold);font-size:11px;letter-spacing:0.2em;text-transform:uppercase;}
+.lightbox-meta .title{font-family:var(--display);font-size:26px;font-style:italic;color:var(--ivory);margin-top:6px;}
+.lightbox-count{color:var(--stone);font-size:12px;align-self:flex-end;}
+.lightbox-close{
+  position:absolute;
+  top:32px;right:var(--gutter);
+  font-size:11px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--ivory-dim);
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.lightbox-close:hover{color:var(--gold);}
+.lightbox-nav{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:52px;height:52px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--ivory);
+  transition:all .35s var(--ease);
+}
+.lightbox-nav:hover{border-color:var(--gold);color:var(--gold);}
+.lightbox-nav.prev{left:calc(var(--gutter) - 10px);}
+.lightbox-nav.next{right:calc(var(--gutter) - 10px);}
+@media (max-width:700px){
+  .lightbox-nav{width:40px;height:40px;}
+  .lightbox-nav.prev{left:10px;}
+  .lightbox-nav.next{right:10px;}
+  .lightbox-meta{flex-direction:column;gap:8px;}
+}
+
+/* ============================================================
+   Featured Stories
+   ============================================================ */
+.stories{background:var(--charcoal);}
+.story{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(30px,5vw,90px);
+  align-items:center;
+  margin-bottom:130px;
+}
+.story:last-child{margin-bottom:0;}
+.story:nth-child(even) .story-media{order:2;}
+.story-media{
+  aspect-ratio:5/6;
+  overflow:hidden;
+  position:relative;
+}
+.story-num{
+  font-family:var(--display);
+  font-size:13px;
+  color:var(--gold);
+  letter-spacing:0.1em;
+  margin-bottom:20px;
+  display:block;
+}
+.story-copy h3{
+  font-family:var(--display);
+  font-size:clamp(30px,3.6vw,44px);
+  font-weight:400;
+  font-style:italic;
+  line-height:1.15;
+  color:var(--ivory);
+  margin-bottom:22px;
+}
+.story-copy p{
+  font-size:16px;
+  line-height:1.85;
+  color:var(--stone);
+  margin-bottom:32px;
+  max-width:440px;
+}
+.story-link{
+  font-size:11px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color:var(--ivory);
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  padding-bottom:8px;
+  border-bottom:1px solid var(--line);
+  transition:all .4s var(--ease);
+}
+.story-link:hover{color:var(--gold);border-color:var(--gold);gap:18px;}
+@media (max-width:800px){
+  .story{grid-template-columns:1fr;}
+  .story:nth-child(even) .story-media{order:0;}
+  .story{margin-bottom:80px;}
+}
+
+/* ============================================================
+   Services
+   ============================================================ */
+.services{background:var(--ink);}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  background:var(--line);
+  border:1px solid var(--line);
+}
+.service-card{
+  background:var(--ink);
+  padding:0;
+  display:flex;
+  flex-direction:column;
+}
+.service-media{
+  aspect-ratio:4/3;
+  overflow:hidden;
+  position:relative;
+}
+.service-media .plate{transition:transform .9s var(--ease-out);}
+.service-card:hover .service-media .plate{transform:scale(1.07);}
+.service-body{
+  padding:38px 34px 42px;
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+.service-body h3{
+  font-family:var(--display);
+  font-size:25px;
+  font-weight:400;
+  font-style:italic;
+  color:var(--ivory);
+  margin-bottom:14px;
+}
+.service-body p{
+  font-size:14px;
+  line-height:1.8;
+  color:var(--stone);
+  flex:1;
+  margin-bottom:26px;
+}
+.service-link{
+  font-size:10px;
+  letter-spacing:0.18em;
+  text-transform:uppercase;
+  color:var(--gold);
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.service-card:hover .service-link{gap:16px;}
+.service-link{transition:gap .4s var(--ease);}
+@media (max-width:900px){
+  .services-grid{grid-template-columns:1fr;}
+}
+
+/* ============================================================
+   Reviews
+   ============================================================ */
+.reviews{background:var(--charcoal);}
+.rating-summary{
+  display:flex;
+  align-items:center;
+  gap:36px;
+  margin-bottom:64px;
+  flex-wrap:wrap;
+}
+.rating-big{
+  font-family:var(--display);
+  font-size:64px;
+  color:var(--gold);
+  font-weight:400;
+  line-height:1;
+}
+.rating-side .stars{color:var(--gold);font-size:18px;letter-spacing:3px;margin-bottom:8px;}
+.rating-side .count{color:var(--stone);font-size:13px;letter-spacing:0.05em;}
+.rating-divider{width:1px;height:54px;background:var(--line);}
+
+.reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:28px;
+}
+.review-card{
+  border:1px solid var(--line);
+  padding:34px 30px;
+  background:var(--charcoal-2);
+  transition:border-color .4s var(--ease), transform .4s var(--ease);
+}
+.review-card:hover{border-color:var(--gold);transform:translateY(-4px);}
+.review-stars{color:var(--gold);font-size:14px;letter-spacing:3px;margin-bottom:18px;}
+.review-text{
+  font-size:15px;
+  line-height:1.8;
+  color:var(--ivory-dim);
+  font-style:italic;
+  font-family:var(--display);
+  font-weight:400;
+  margin-bottom:24px;
+}
+.review-who{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.review-avatar{
+  width:42px;height:42px;
+  border-radius:50%;
+  overflow:hidden;
+  flex-shrink:0;
+}
+.review-name{font-size:13px;color:var(--ivory);letter-spacing:0.02em;}
+.review-date{font-size:11px;color:var(--stone);margin-top:2px;}
+@media (max-width:900px){
+  .reviews-grid{grid-template-columns:1fr;}
+}
+
+/* Review form */
+.review-form-wrap{
+  margin-top:90px;
+  border:1px solid var(--line);
+  padding:clamp(32px,5vw,64px);
+  background:var(--charcoal-2);
+  position:relative;
+}
+.review-form-wrap h3{
+  font-family:var(--display);
+  font-size:clamp(26px,3vw,34px);
+  font-style:italic;
+  font-weight:400;
+  color:var(--ivory);
+  margin-bottom:8px;
+}
+.review-form-wrap > p{
+  color:var(--stone);
+  font-size:14px;
+  margin-bottom:34px;
+}
+.star-picker{
+  display:flex;
+  gap:10px;
+  margin-bottom:30px;
+}
+.star-picker button{
+  font-size:30px;
+  color:var(--line);
+  transition:color .25s ease, transform .2s ease;
+  line-height:1;
+}
+.star-picker button.active,.star-picker button:hover{color:var(--gold);}
+.star-picker button:hover{transform:scale(1.15);}
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  margin-bottom:24px;
+}
+.field{display:flex;flex-direction:column;gap:10px;}
+.field.full{grid-column:1/-1;}
+.field label{
+  font-size:11px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color:var(--stone);
+}
+.field input,.field textarea,.field select{
+  background:transparent;
+  border:none;
+  border-bottom:1px solid var(--line);
+  color:var(--ivory);
+  font-size:15px;
+  padding:10px 2px;
+  transition:border-color .3s ease;
+  font-weight:300;
+}
+.field select option{background:var(--charcoal);}
+.field input:focus,.field textarea:focus,.field select:focus{
+  border-color:var(--gold);
+  outline:none;
+}
+.field textarea{resize:vertical;min-height:90px;}
+.field.error input,.field.error textarea{border-color:#C97A6E;}
+.field-error-msg{font-size:11px;color:#C97A6E;min-height:14px;}
+
+.form-msg{
+  margin-top:20px;
+  padding:16px 20px;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:0.02em;
+  display:none;
+  align-items:center;
+  gap:12px;
+}
+.form-msg.show{display:flex;}
+.form-msg svg{width:18px;height:18px;flex-shrink:0;}
+
+/* ============================================================
+   Testimonials carousel
+   ============================================================ */
+.testimonials{
+  background:var(--ink);
+  overflow:hidden;
+}
+.t-track-wrap{position:relative;}
+.t-track{
+  display:flex;
+  transition:transform .7s var(--ease);
+}
+.t-slide{
+  min-width:100%;
+  display:flex;
+  justify-content:center;
+}
+.t-card{
+  max-width:680px;
+  text-align:center;
+  padding:0 20px;
+}
+.t-avatar{
+  width:78px;height:78px;
+  border-radius:50%;
+  overflow:hidden;
+  margin:0 auto 26px;
+  border:1px solid var(--gold);
+  padding:3px;
+}
+.t-avatar .plate{border-radius:50%;}
+.t-stars{color:var(--gold);letter-spacing:4px;font-size:15px;margin-bottom:22px;}
+.t-quote{
+  font-family:var(--display);
+  font-size:clamp(20px,2.6vw,30px);
+  font-style:italic;
+  font-weight:400;
+  color:var(--ivory);
+  line-height:1.5;
+  margin-bottom:28px;
+}
+.t-name{font-size:13px;letter-spacing:0.06em;color:var(--ivory);}
+.t-role{font-size:11px;color:var(--stone);margin-top:4px;text-transform:uppercase;letter-spacing:0.1em;}
+.t-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:26px;
+  margin-top:52px;
+}
+.t-arrow{
+  width:44px;height:44px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .35s ease;
+}
+.t-arrow:hover{border-color:var(--gold);color:var(--gold);}
+.t-dots{display:flex;gap:9px;}
+.t-dot{
+  width:6px;height:6px;
+  border-radius:50%;
+  background:var(--line);
+  transition:all .35s ease;
+}
+.t-dot.active{background:var(--gold);width:20px;border-radius:3px;}
+
+/* ============================================================
+   Instagram grid
+   ============================================================ */
+.social{background:var(--charcoal);text-align:center;}
+.social .section-head{margin-bottom:50px;}
+.social-handle{
+  color:var(--gold);
+  font-size:14px;
+  letter-spacing:0.04em;
+  margin-top:10px;
+  display:block;
+}
+.social-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-bottom:48px;
+}
+.social-item{
+  aspect-ratio:1/1;
+  overflow:hidden;
+  position:relative;
+}
+.social-item .plate{transition:transform .6s var(--ease);}
+.social-item::before{
+  content:'';
+  position:absolute;inset:0;
+  background:rgba(8,8,8,0.5);
+  opacity:0;
+  transition:opacity .4s ease;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1;
+}
+.social-item:hover .plate{transform:scale(1.08);}
+.social-item:hover::before{opacity:1;}
+.social-item svg{
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-50%) scale(0.7);
+  opacity:0;
+  transition:all .4s ease;
+  z-index:2;
+  color:var(--ivory);
+  width:22px;height:22px;
+}
+.social-item:hover svg{opacity:1;transform:translate(-50%,-50%) scale(1);}
+@media (max-width:800px){
+  .social-grid{grid-template-columns:repeat(2,1fr);}
+}
+
+/* ============================================================
+   Booking
+   ============================================================ */
+.booking{
+  background:var(--charcoal);
+  position:relative;
+}
+.booking-intro{
+  text-align:center;
+  max-width:640px;
+  margin:0 auto 70px;
+}
+.booking-intro h2{
+  font-family:var(--display);
+  font-size:clamp(36px,5vw,64px);
+  font-weight:400;
+  font-style:italic;
+  color:var(--ivory);
+  margin-top:18px;
+  line-height:1.1;
+}
+.booking-intro p{
+  margin-top:22px;
+  color:var(--stone);
+  font-size:16px;
+  line-height:1.8;
+}
+.booking-actions{
+  display:flex;
+  gap:18px;
+  justify-content:center;
+  margin-top:40px;
+  flex-wrap:wrap;
+}
+.booking-form{
+  max-width:820px;
+  margin:0 auto;
+  border:1px solid var(--line);
+  padding:clamp(30px,5vw,60px);
+  background:var(--charcoal-2);
+}
+
+/* ============================================================
+   Contact
+   ============================================================ */
+.contact{background:var(--ink);}
+.contact-grid{
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  gap:clamp(40px,6vw,90px);
+}
+.contact-list{display:flex;flex-direction:column;gap:30px;margin-top:36px;}
+.contact-row{
+  display:flex;
+  gap:20px;
+  align-items:flex-start;
+  padding-bottom:26px;
+  border-bottom:1px solid var(--line);
+}
+.contact-row:last-child{border-bottom:none;}
+.contact-row .ic{
+  width:38px;height:38px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+  color:var(--gold);
+}
+.contact-row .ic svg{width:16px;height:16px;}
+.contact-row .label{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--stone);margin-bottom:6px;}
+.contact-row .value{font-size:16px;color:var(--ivory);font-family:var(--display);font-style:italic;}
+.contact-row a.value:hover{color:var(--gold);}
+
+.map-wrap{
+  aspect-ratio:4/3;
+  border:1px solid var(--line);
+  position:relative;
+  overflow:hidden;
+  background:
+    linear-gradient(var(--line-soft) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line-soft) 1px, transparent 1px),
+    var(--charcoal-2);
+  background-size:32px 32px;
+}
+.map-wrap .pin{
+  position:absolute;
+  top:50%;left:50%;
+  transform:translate(-50%,-100%);
+  display:flex;flex-direction:column;align-items:center;
+}
+.map-wrap .pin svg{width:34px;height:34px;color:var(--gold);}
+.map-wrap .pin-label{
+  margin-top:8px;
+  font-size:11px;
+  letter-spacing:0.1em;
+  color:var(--ivory-dim);
+  background:rgba(8,8,8,0.6);
+  padding:4px 10px;
+}
+.map-wrap .note{
+  position:absolute;
+  bottom:16px;left:16px;
+  font-size:10px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--stone);
+}
+
+.contact-form{margin-top:36px;}
+@media (max-width:900px){
+  .contact-grid{grid-template-columns:1fr;}
+}
+
+/* ============================================================
+   Footer
+   ============================================================ */
+footer{
+  background:var(--ink);
+  border-top:1px solid var(--line);
+  padding:90px 0 34px;
+}
+.footer-top{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:50px;
+  padding-bottom:70px;
+}
+.footer-brand .nav-logo{font-size:28px;margin-bottom:16px;display:block;}
+.footer-brand p{color:var(--stone);font-size:14px;line-height:1.8;max-width:280px;}
+.footer-col h4{
+  font-size:11px;
+  letter-spacing:0.16em;
+  text-transform:uppercase;
+  color:var(--gold);
+  margin-bottom:22px;
+}
+.footer-col ul{display:flex;flex-direction:column;gap:14px;}
+.footer-col a{color:var(--ivory-dim);font-size:14px;transition:color .3s ease;}
+.footer-col a:hover{color:var(--gold);}
+.footer-social{display:flex;gap:14px;}
+.footer-social a{
+  width:38px;height:38px;
+  border:1px solid var(--line);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .3s ease;
+}
+.footer-social a:hover{border-color:var(--gold);color:var(--gold);}
+.footer-social svg{width:15px;height:15px;}
+.footer-bottom{
+  padding-top:30px;
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+  font-size:12px;
+  color:var(--stone);
+}
+@media (max-width:900px){
+  .footer-top{grid-template-columns:1fr 1fr;gap:40px;}
+}
+@media (max-width:560px){
+  .footer-top{grid-template-columns:1fr;}
+}
+
+/* reduced motion */
+@media (prefers-reduced-motion: reduce){
+  *{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important;scroll-behavior:auto !important;}
+}
+
+/* skip link */
+.skip-link{
+  position:absolute;
+  left:-999px;
+  top:0;
+  background:var(--gold);
+  color:var(--ink);
+  padding:12px 20px;
+  z-index:10001;
+  font-size:13px;
+}
+.skip-link:focus{left:16px;top:16px;}
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span>View</span></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<header class="nav" id="siteNav">
+  <a href="#home" class="nav-logo">Elowen <em>Marsh</em></a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#booking" class="nav-cta">Book Now</a>
+  </div>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#services">Services</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a href="#booking" class="nav-cta">Book Now</a>
+</div>
+
+<main id="main">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="home" style="padding:0;">
+  <div class="hero-media">
+    <div class="plate plate--dusk" style="background-image:url('https://images.unsplash.com/photo-1758810409620-f4961f7431e8?fm=jpg&q=80&w=2400&auto=format&fit=crop')" data-img="hero-cinematic-couple-silhouette.jpg" data-seed="hero-couple" role="img" aria-label="Silhouette of a couple embracing at golden hour"></div>
+  </div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Fine Art Wedding &amp; Portrait Photography</span>
+    <h1 class="hero-title">Elowen<br><em>Marsh</em></h1>
+    <p class="hero-sub">Capturing stories. Creating timeless memories, one unrepeatable moment at a time.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn gold">View Portfolio</a>
+      <a href="#booking" class="btn ghost">Book a Session</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <span class="line"></span>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-portrait reveal">
+        <div class="plate plate--portrait" style="background-image:url('https://images.unsplash.com/photo-1562583489-bf23ec64651d?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="photographer-portrait-elowen-marsh.jpg" role="img" aria-label="Portrait of photographer Elowen Marsh holding a camera in a field"></div>
+        <div class="frame" aria-hidden="true"></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow reveal">About the Artist</span>
+        <h2 class="reveal reveal-delay-1">"Photography is more than taking pictures — it is preserving what deserves to be remembered forever."</h2>
+        <p class="lede reveal reveal-delay-2">I'm Elowen, a fine art wedding and portrait photographer based in London, working with couples and individuals across the UK and further afield.</p>
+        <p class="body reveal reveal-delay-2">My approach is quiet and observational — I spend more time watching than directing, so what ends up in the frame is the moment as it actually happened: unposed laughter, a held hand, the light exactly as it fell. Every gallery is graded by hand to feel like a single, coherent story rather than a stack of photographs.</p>
+        <div class="about-meta reveal reveal-delay-3">
+          <div><div class="label">Based In</div><div class="value">London, UK</div></div>
+          <div><div class="label">Specialism</div><div class="value">Weddings &amp; Portraits</div></div>
+          <div><div class="label">Style</div><div class="value">Fine Art, Cinematic</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" role="list">
+      <div class="stat reveal" role="listitem"><div class="num" data-count="150">0</div><div class="label">Weddings Shot</div></div>
+      <div class="stat reveal reveal-delay-1" role="listitem"><div class="num" data-count="300">0</div><div class="label">Portrait Sessions</div></div>
+      <div class="stat reveal reveal-delay-2" role="listitem"><div class="num" data-count="8">0</div><div class="label">Years Experience</div></div>
+      <div class="stat reveal reveal-delay-3" role="listitem"><div class="num" data-count="25">0</div><div class="label">Awards</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     PORTFOLIO
+     ============================================================ -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="portfolio-head">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="eyebrow reveal">Selected Work</span>
+        <h2 class="reveal reveal-delay-1">A Portfolio of<br>Quiet Moments</h2>
+      </div>
+      <div class="filters reveal reveal-delay-2" role="tablist" aria-label="Filter portfolio by category">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+        <button class="filter-btn" data-filter="weddings" role="tab" aria-selected="false">Weddings</button>
+        <button class="filter-btn" data-filter="pre-weddings" role="tab" aria-selected="false">Pre-Weddings</button>
+        <button class="filter-btn" data-filter="portraits" role="tab" aria-selected="false">Portraits</button>
+        <button class="filter-btn" data-filter="fashion" role="tab" aria-selected="false">Fashion</button>
+        <button class="filter-btn" data-filter="events" role="tab" aria-selected="false">Events</button>
+        <button class="filter-btn" data-filter="cinematic" role="tab" aria-selected="false">Cinematic</button>
+      </div>
+    </div>
+
+    <div class="masonry" id="masonryGrid"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Portfolio image viewer">
+  <button class="lightbox-close" id="lightboxClose">
+    Close
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+  <div class="lightbox-inner">
+    <div class="lightbox-frame" id="lightboxFrame"></div>
+    <div class="lightbox-meta">
+      <div>
+        <div class="cat" id="lightboxCat"></div>
+        <div class="title" id="lightboxTitle"></div>
+      </div>
+      <div class="lightbox-count" id="lightboxCount"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FEATURED STORIES
+     ============================================================ -->
+<section class="stories">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Featured Stories</span>
+      <h2>Full Galleries,<br>Told in Full</h2>
+    </div>
+
+    <div class="story">
+      <div class="story-media reveal">
+        <div class="plate plate--warm" style="background-image:url('https://images.unsplash.com/photo-1723373457096-54329042b2b5?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="story-timeless-wedding.jpg" role="img" aria-label="Bride and groom celebrating with confetti after their ceremony"></div>
+      </div>
+      <div class="story-copy reveal reveal-delay-1">
+        <span class="story-num">Story No. 01</span>
+        <h3>A Timeless Wedding</h3>
+        <p>An intimate celebration in the Cotswolds, filled with emotion, laughter, and the kind of unforced moments that photographs are supposed to hold onto.</p>
+        <a href="#" class="story-link">View Story <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="story">
+      <div class="story-media reveal">
+        <div class="plate plate--cinematic" style="background-image:url('https://images.unsplash.com/photo-1758810409620-f4961f7431e8?fm=jpg&q=80&w=2400&auto=format&fit=crop')" data-img="story-golden-hour-elopement.jpg" role="img" aria-label="Silhouette of a couple at sunset during an elopement"></div>
+      </div>
+      <div class="story-copy reveal reveal-delay-1">
+        <span class="story-num">Story No. 02</span>
+        <h3>A Golden Hour Elopement</h3>
+        <p>Just the two of them, a Scottish hillside, and the last light of the day — proof that the smallest weddings can hold the biggest feeling.</p>
+        <a href="#" class="story-link">View Story <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="story">
+      <div class="story-media reveal">
+        <div class="plate plate--fashion" data-img="story-editorial-fashion.jpg" role="img" aria-label="Editorial fashion portrait with dramatic studio lighting"></div>
+      </div>
+      <div class="story-copy reveal reveal-delay-1">
+        <span class="story-num">Story No. 03</span>
+        <h3>An Editorial in Grey</h3>
+        <p>A fashion story shot on a rooftop at dusk for an independent designer's debut collection — structured, graphic, and unmistakably London.</p>
+        <a href="#" class="story-link">View Story <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES
+     ============================================================ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What I Offer</span>
+      <h2>Services Built<br>Around Your Story</h2>
+      <p>Every package is shaped around how you actually want the day to feel — quiet observation, full creative direction, or somewhere in between.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-media"><div class="plate plate--dusk" style="background-image:url('https://images.unsplash.com/photo-1718721810004-a486df204cc9?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="service-wedding.jpg" role="img" aria-label="Bride and groom kissing on the beach"></div></div>
+        <div class="service-body">
+          <h3>Wedding Photography</h3>
+          <p>Complete wedding-day storytelling, from first light to last dance, delivered as one cinematic, cohesive gallery.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-media"><div class="plate plate--couple" style="background-image:url('https://images.unsplash.com/photo-1754069032090-a5f46d26be06?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="service-prewedding.jpg" role="img" aria-label="Couple embracing under a willow tree outdoors"></div></div>
+        <div class="service-body">
+          <h3>Pre-Wedding</h3>
+          <p>Relaxed, creative couple portraits and cinematic pre-wedding sessions, shot on location of your choosing.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-media"><div class="plate plate--portrait" data-img="service-portrait.jpg" role="img" aria-label="Close-up editorial portrait with natural lighting"></div></div>
+        <div class="service-body">
+          <h3>Portrait Photography</h3>
+          <p>Personal, lifestyle and editorial portraits for individuals, families and professionals who want images that actually look like them.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-media"><div class="plate plate--fashion" data-img="service-fashion.jpg" role="img" aria-label="Fashion editorial model against a textured backdrop"></div></div>
+        <div class="service-body">
+          <h3>Fashion Photography</h3>
+          <p>High-end fashion and editorial work for designers, brands and personal lookbooks, shot with a considered, graphic eye.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-media"><div class="plate plate--event" data-img="service-event.jpg" role="img" aria-label="Guests at an evening private event"></div></div>
+        <div class="service-body">
+          <h3>Event Photography</h3>
+          <p>Discreet, professional coverage for private celebrations and corporate events that still feel like real moments, not staged ones.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-media"><div class="plate plate--cinematic" style="background-image:url('https://images.unsplash.com/photo-1758810409620-f4961f7431e8?fm=jpg&q=80&w=2400&auto=format&fit=crop')" data-img="service-cinematic.jpg" role="img" aria-label="Cinematic wide shot of a couple silhouetted against the sky"></div></div>
+        <div class="service-body">
+          <h3>Cinematic Films</h3>
+          <p>A short, scored highlight film to sit alongside your gallery — for the moments that a still frame can't quite hold.</p>
+          <a href="#booking" class="service-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     REVIEWS
+     ============================================================ -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Client Reviews</span>
+      <h2>Kind Words From<br>Real Weddings</h2>
+    </div>
+
+    <div class="rating-summary reveal reveal-delay-1">
+      <div class="rating-big" id="avgRating">4.9</div>
+      <div class="rating-side">
+        <div class="stars" id="avgStars">★★★★★</div>
+        <div class="count"><span id="reviewCount">127</span> reviews, based on real client feedback</div>
+      </div>
+      <div class="rating-divider"></div>
+      <div class="rating-side">
+        <div class="count">100% of couples would recommend</div>
+      </div>
+    </div>
+
+    <div class="reviews-grid" id="reviewsGrid">
+      <!-- seeded reviews injected by JS, real DOM present for no-JS fallback below -->
+      <noscript>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Absolutely amazing experience. Every photograph feels cinematic and emotional."</p>
+          <div class="review-who"><div class="review-name">Aanya Sharma</div></div>
+        </div>
+      </noscript>
+    </div>
+
+    <div class="review-form-wrap reveal">
+      <h3>How Was Your Experience?</h3>
+      <p>Leave a review to help other couples find their photographer.</p>
+      <form id="reviewForm" novalidate>
+        <div class="star-picker" id="starPicker" role="radiogroup" aria-label="Star rating">
+          <button type="button" data-star="1" aria-label="1 star">★</button>
+          <button type="button" data-star="2" aria-label="2 stars">★</button>
+          <button type="button" data-star="3" aria-label="3 stars">★</button>
+          <button type="button" data-star="4" aria-label="4 stars">★</button>
+          <button type="button" data-star="5" aria-label="5 stars">★</button>
+        </div>
+        <input type="hidden" id="starValue" value="0">
+        <div class="field-error-msg" id="starError"></div>
+
+        <div class="form-grid">
+          <div class="field" id="fieldName">
+            <label for="revName">Your Name</label>
+            <input type="text" id="revName" name="name" placeholder="Jane Doe">
+            <div class="field-error-msg"></div>
+          </div>
+          <div class="field" id="fieldEmail">
+            <label for="revEmail">Email</label>
+            <input type="email" id="revEmail" name="email" placeholder="jane@email.com">
+            <div class="field-error-msg"></div>
+          </div>
+          <div class="field full" id="fieldText">
+            <label for="revText">Your Review</label>
+            <textarea id="revText" name="review" placeholder="Tell us about your experience..."></textarea>
+            <div class="field-error-msg"></div>
+          </div>
+        </div>
+        <button type="submit" class="btn gold">Submit Review</button>
+        <div class="form-msg" id="reviewMsg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>
+          <span>Thank you — your review has been added below.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS CAROUSEL
+     ============================================================ -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">In Their Words</span>
+      <h2>Stories From<br>The Aisle</h2>
+    </div>
+
+    <div class="t-track-wrap">
+      <div class="t-track" id="tTrack">
+        <div class="t-slide">
+          <div class="t-card">
+            <div class="t-avatar"><div class="plate plate--bw" data-img="testimonial-1.jpg" role="img" aria-label="Portrait of Aanya Sharma"></div></div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Elowen didn't just photograph our wedding, she understood it. Every image feels like the day actually felt."</p>
+            <div class="t-name">Aanya &amp; Devan Sharma</div>
+            <div class="t-role">Married September 2025</div>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card">
+            <div class="t-avatar"><div class="plate plate--bw" data-img="testimonial-2.jpg" role="img" aria-label="Portrait of Marcus Webb"></div></div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"We are not photogenic people and somehow every single photo looks like us on our best day. Worth every penny."</p>
+            <div class="t-name">Marcus &amp; Freya Webb</div>
+            <div class="t-role">Married June 2025</div>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card">
+            <div class="t-avatar"><div class="plate plate--bw" data-img="testimonial-3.jpg" role="img" aria-label="Portrait of Priya Nair"></div></div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"Calm, unobtrusive, and completely in control of the light. Our families still talk about how easy she made everyone feel."</p>
+            <div class="t-name">Priya Nair</div>
+            <div class="t-role">Portrait Session, 2025</div>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card">
+            <div class="t-avatar"><div class="plate plate--bw" data-img="testimonial-4.jpg" role="img" aria-label="Portrait of Tom Ellery"></div></div>
+            <div class="t-stars">★★★★★</div>
+            <p class="t-quote">"The gallery arrived exactly on time and I cried opening it. That's the whole review, really."</p>
+            <div class="t-name">Tom &amp; Isla Ellery</div>
+            <div class="t-role">Married April 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="t-controls">
+      <button class="t-arrow" id="tPrev" aria-label="Previous testimonial"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <div class="t-dots" id="tDots"></div>
+      <button class="t-arrow" id="tNext" aria-label="Next testimonial"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18l6-6-6-6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     INSTAGRAM / SOCIAL
+     ============================================================ -->
+<section class="social">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Follow the Journey</span>
+      <h2>@elowenmarshphoto</h2>
+      <p>Behind-the-scenes moments, unedited frames, and the odd bit of chaos from wedding season.</p>
+    </div>
+
+    <div class="social-grid">
+      <a href="#" class="social-item reveal" aria-label="View on Instagram">
+        <div class="plate plate--warm" style="background-image:url('https://images.unsplash.com/photo-1723373457096-54329042b2b5?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="ig-1.jpg" role="img" aria-label="Bride and groom walking through confetti"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-1" aria-label="View on Instagram">
+        <div class="plate plate--cinematic" style="background-image:url('https://images.unsplash.com/photo-1758810409620-f4961f7431e8?fm=jpg&q=80&w=2400&auto=format&fit=crop')" data-img="ig-2.jpg" role="img" aria-label="Couple silhouetted at sunset"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-2" aria-label="View on Instagram">
+        <div class="plate plate--couple" style="background-image:url('https://images.unsplash.com/photo-1754069032090-a5f46d26be06?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="ig-3.jpg" role="img" aria-label="Couple embracing outdoors under a tree"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-3" aria-label="View on Instagram">
+        <div class="plate plate--fashion" data-img="ig-4.jpg" role="img" aria-label="Instagram photo 4"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal" aria-label="View on Instagram">
+        <div class="plate plate--dusk" style="background-image:url('https://images.unsplash.com/photo-1718721810004-a486df204cc9?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="ig-5.jpg" role="img" aria-label="Bride and groom kissing by the sea"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-1" aria-label="View on Instagram">
+        <div class="plate plate--event" data-img="ig-6.jpg" role="img" aria-label="Instagram photo 6"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-2" aria-label="View on Instagram">
+        <div class="plate plate--portrait" style="background-image:url('https://images.unsplash.com/photo-1562583489-bf23ec64651d?fm=jpg&q=80&w=1600&auto=format&fit=crop')" data-img="ig-7.jpg" role="img" aria-label="Behind the scenes, camera in hand"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+      <a href="#" class="social-item reveal reveal-delay-3" aria-label="View on Instagram">
+        <div class="plate plate--warm" data-img="ig-8.jpg" role="img" aria-label="Instagram photo 8"></div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+      </a>
+    </div>
+
+    <a href="#" class="btn ghost reveal">Follow on Instagram</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     BOOKING
+     ============================================================ -->
+<section class="booking" id="booking">
+  <div class="container">
+    <div class="booking-intro reveal">
+      <span class="eyebrow" style="justify-content:center;">Get In Touch</span>
+      <h2>Let's Create Something Timeless</h2>
+      <p>Have a story worth remembering? Let's turn your moments into photographs that last forever. Tell me a little about your day and I'll be in touch within 48 hours.</p>
+    </div>
+
+    <form class="booking-form reveal" id="bookingForm" novalidate>
+      <div class="form-grid">
+        <div class="field" id="bFieldName">
+          <label for="bName">Name</label>
+          <input type="text" id="bName" name="name" placeholder="Your full name">
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field" id="bFieldEmail">
+          <label for="bEmail">Email</label>
+          <input type="email" id="bEmail" name="email" placeholder="you@email.com">
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field" id="bFieldPhone">
+          <label for="bPhone">Phone</label>
+          <input type="tel" id="bPhone" name="phone" placeholder="+44 7700 900000">
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field" id="bFieldType">
+          <label for="bType">Photography Type</label>
+          <select id="bType" name="type">
+            <option value="">Select a service</option>
+            <option>Wedding Photography</option>
+            <option>Pre-Wedding Session</option>
+            <option>Portrait Photography</option>
+            <option>Fashion Photography</option>
+            <option>Event Photography</option>
+          </select>
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field" id="bFieldDate">
+          <label for="bDate">Preferred Date</label>
+          <input type="date" id="bDate" name="date">
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field" id="bFieldLocation">
+          <label for="bLocation">Location</label>
+          <input type="text" id="bLocation" name="location" placeholder="Venue or city">
+          <div class="field-error-msg"></div>
+        </div>
+        <div class="field full" id="bFieldMessage">
+          <label for="bMessage">Message</label>
+          <textarea id="bMessage" name="message" placeholder="Tell me about your day..."></textarea>
+          <div class="field-error-msg"></div>
+        </div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;">
+        <button type="submit" class="btn gold">Send Enquiry</button>
+      </div>
+      <div class="form-msg" id="bookingMsg">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>
+        <span>Thank you — your enquiry has been sent. I'll reply within 48 hours.</span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT
+     ============================================================ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow reveal">Contact</span>
+        <h2 class="reveal reveal-delay-1" style="font-family:var(--display);font-size:clamp(30px,3.6vw,44px);font-weight:400;font-style:italic;color:var(--ivory);margin-top:18px;">Say Hello</h2>
+        <div class="contact-list">
+          <div class="contact-row reveal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+            <div><div class="label">Email</div><a class="value" href="mailto:hello@elowenmarsh.com">hello@elowenmarsh.com</a></div>
+          </div>
+          <div class="contact-row reveal reveal-delay-1">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><div class="label">Phone</div><a class="value" href="tel:+442071234567">+44 20 7123 4567</a></div>
+          </div>
+          <div class="contact-row reveal reveal-delay-2">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="label">Studio</div><div class="value">London, United Kingdom</div></div>
+          </div>
+          <div class="contact-row reveal reveal-delay-3">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+            <div><div class="label">Instagram</div><a class="value" href="#" target="_blank" rel="noopener">@elowenmarshphoto</a></div>
+          </div>
+          <div class="contact-row reveal reveal-delay-4">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.6 6.32A8 8 0 004.13 15.3L3 21l5.85-1.1a8 8 0 0011.63-13.6z"/></svg></div>
+            <div><div class="label">WhatsApp</div><a class="value" href="#" target="_blank" rel="noopener">Message on WhatsApp</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="map-wrap reveal reveal-delay-1">
+          <div class="pin">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg>
+            <span class="pin-label">London Studio</span>
+          </div>
+          <span class="note">Map placeholder — connect Google Maps API</span>
+        </div>
+
+        <form class="contact-form reveal reveal-delay-2" id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field" id="cFieldName">
+              <label for="cName">Name</label>
+              <input type="text" id="cName" name="name" placeholder="Your name">
+              <div class="field-error-msg"></div>
+            </div>
+            <div class="field" id="cFieldEmail">
+              <label for="cEmail">Email</label>
+              <input type="email" id="cEmail" name="email" placeholder="you@email.com">
+              <div class="field-error-msg"></div>
+            </div>
+            <div class="field full" id="cFieldMessage">
+              <label for="cMessage">Message</label>
+              <textarea id="cMessage" name="message" placeholder="How can I help?"></textarea>
+              <div class="field-error-msg"></div>
+            </div>
+          </div>
+          <button type="submit" class="btn gold">Send Message</button>
+          <div class="form-msg" id="contactMsg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 6L9 17l-5-5"/></svg>
+            <span>Thank you — your message has been sent.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="nav-logo">Elowen <em>Marsh</em></span>
+        <p>Stories captured beautifully. Fine art wedding and portrait photography based in London, available worldwide.</p>
+        <div class="footer-social" style="margin-top:26px;">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.6 6.32A8 8 0 004.13 15.3L3 21l5.85-1.1a8 8 0 0011.63-13.6z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#booking">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@elowenmarsh.com">hello@elowenmarsh.com</a></li>
+          <li><a href="tel:+442071234567">+44 20 7123 4567</a></li>
+          <li><a href="#">London, UK</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Elowen Marsh Photography. All Rights Reserved.</span>
+      <span>Site design — fine art photography, London</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ============================================================
+     PORTFOLIO DATA
+     Single source of truth for masonry grid + lightbox.
+     Swap `img` with a real photo URL/path to go live; the plate
+     class only supplies the placeholder gradient treatment.
+     ============================================================ */
+  var HERO_COUPLE = "https://images.unsplash.com/photo-1758810409620-f4961f7431e8?fm=jpg&q=80&w=1600&auto=format&fit=crop";
+  var WEDDING_AISLE = "https://images.unsplash.com/photo-1723373457096-54329042b2b5?fm=jpg&q=80&w=1600&auto=format&fit=crop";
+  var BEACH_KISS = "https://images.unsplash.com/photo-1718721810004-a486df204cc9?fm=jpg&q=80&w=1600&auto=format&fit=crop";
+  var WILLOW_EMBRACE = "https://images.unsplash.com/photo-1754069032090-a5f46d26be06?fm=jpg&q=80&w=1600&auto=format&fit=crop";
+
+  var portfolioData = [
+    {cat:'weddings', catLabel:'Weddings', title:'The Ashworth Wedding', size:'tall', plate:'plate--dusk', img:BEACH_KISS},
+    {cat:'portraits', catLabel:'Portraits', title:'Study in Light', size:'mid', plate:'plate--portrait'},
+    {cat:'fashion', catLabel:'Fashion', title:'Grey Season', size:'mid', plate:'plate--fashion'},
+    {cat:'pre-weddings', catLabel:'Pre-Weddings', title:'Highland Promise', size:'wide', plate:'plate--couple', img:WILLOW_EMBRACE},
+    {cat:'cinematic', catLabel:'Cinematic', title:'Last Light', size:'tall', plate:'plate--cinematic', img:HERO_COUPLE},
+    {cat:'events', catLabel:'Events', title:'The Whitfield Gala', size:'mid', plate:'plate--event'},
+    {cat:'weddings', catLabel:'Weddings', title:'Coastal Vows', size:'mid', plate:'plate--warm', img:WEDDING_AISLE},
+    {cat:'portraits', catLabel:'Portraits', title:'Quiet Hour', size:'tall', plate:'plate--bw'},
+    {cat:'pre-weddings', catLabel:'Pre-Weddings', title:'Two, Untitled', size:'mid', plate:'plate--dusk'},
+    {cat:'cinematic', catLabel:'Cinematic', title:'Between Frames', size:'wide', plate:'plate--cinematic'},
+    {cat:'fashion', catLabel:'Fashion', title:'Structure & Line', size:'mid', plate:'plate--fashion'},
+    {cat:'weddings', catLabel:'Weddings', title:'An Autumn Aisle', size:'tall', plate:'plate--warm'},
+    {cat:'events', catLabel:'Events', title:'Candlelit Room', size:'mid', plate:'plate--event'},
+    {cat:'portraits', catLabel:'Portraits', title:'The Long Look', size:'mid', plate:'plate--portrait'}
+  ];
+
+  var grid = document.getElementById('masonryGrid');
+  portfolioData.forEach(function(item, i){
+    var el = document.createElement('div');
+    el.className = 'g-item ' + item.size;
+    el.setAttribute('data-cat', item.cat);
+    el.setAttribute('data-index', i);
+    el.setAttribute('tabindex', '0');
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', 'View ' + item.title + ', ' + item.catLabel);
+    var bgStyle = item.img ? ' style="background-image:url(\'' + item.img + '\')"' : '';
+    el.innerHTML =
+      '<div class="plate ' + item.plate + '"' + bgStyle + ' role="img" aria-label="' + item.title + '"></div>' +
+      '<div class="g-caption"><div class="cat">' + item.catLabel + '</div><div class="title">' + item.title + '</div></div>';
+    grid.appendChild(el);
+  });
+
+  /* ---------------- Filtering ---------------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var items = document.querySelectorAll('.g-item');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var f = btn.getAttribute('data-filter');
+      items.forEach(function(it){
+        var show = (f === 'all' || it.getAttribute('data-cat') === f);
+        it.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---------------- Lightbox ---------------- */
+  var lightbox = document.getElementById('lightbox');
+  var lbFrame = document.getElementById('lightboxFrame');
+  var lbCat = document.getElementById('lightboxCat');
+  var lbTitle = document.getElementById('lightboxTitle');
+  var lbCount = document.getElementById('lightboxCount');
+  var currentIndex = 0;
+
+  function openLightbox(index){
+    currentIndex = index;
+    renderLightbox();
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lightboxClose').focus();
+  }
+  function renderLightbox(){
+    var item = portfolioData[currentIndex];
+    var bgStyle = item.img ? ' style="background-image:url(\'' + item.img + '\')"' : '';
+    lbFrame.innerHTML = '<div class="plate ' + item.plate + '"' + bgStyle + ' role="img" aria-label="' + item.title + '"></div>';
+    lbCat.textContent = item.catLabel;
+    lbTitle.textContent = item.title;
+    lbCount.textContent = (currentIndex + 1) + ' / ' + portfolioData.length;
+  }
+  function closeLightbox(){
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function nextImage(){ currentIndex = (currentIndex + 1) % portfolioData.length; renderLightbox(); }
+  function prevImage(){ currentIndex = (currentIndex - 1 + portfolioData.length) % portfolioData.length; renderLightbox(); }
+
+  grid.addEventListener('click', function(e){
+    var item = e.target.closest('.g-item');
+    if(item){ openLightbox(parseInt(item.getAttribute('data-index'), 10)); }
+  });
+  grid.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){
+      var item = e.target.closest('.g-item');
+      if(item){ e.preventDefault(); openLightbox(parseInt(item.getAttribute('data-index'), 10)); }
+    }
+  });
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  document.getElementById('lightboxNext').addEventListener('click', nextImage);
+  document.getElementById('lightboxPrev').addEventListener('click', prevImage);
+  lightbox.addEventListener('click', function(e){ if(e.target === lightbox){ closeLightbox(); } });
+  document.addEventListener('keydown', function(e){
+    if(!lightbox.classList.contains('open')) return;
+    if(e.key === 'Escape') closeLightbox();
+    if(e.key === 'ArrowRight') nextImage();
+    if(e.key === 'ArrowLeft') prevImage();
+  });
+
+  /* ============================================================
+     NAV: scroll state + mobile menu
+     ============================================================ */
+  var nav = document.getElementById('siteNav');
+  window.addEventListener('scroll', function(){
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, {passive:true});
+
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var isOpen = mobileMenu.classList.toggle('open');
+    burger.classList.toggle('open', isOpen);
+    burger.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileMenu.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+
+  /* ============================================================
+     SCROLL REVEALS
+     ============================================================ */
+  var revealEls = document.querySelectorAll('.reveal');
+  var revealObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.15, rootMargin:'0px 0px -60px 0px'});
+  revealEls.forEach(function(el){ revealObserver.observe(el); });
+
+  /* ============================================================
+     STAT COUNTERS
+     ============================================================ */
+  var counters = document.querySelectorAll('.stat .num');
+  var counterObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        animateCounter(entry.target);
+        counterObserver.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.5});
+  counters.forEach(function(el){ counterObserver.observe(el); });
+
+  function animateCounter(el){
+    var target = parseInt(el.getAttribute('data-count'), 10);
+    var duration = 1600;
+    var start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var progress = Math.min((ts - start) / duration, 1);
+      var eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.floor(eased * target);
+      if(progress < 1){ requestAnimationFrame(step); }
+      else { el.textContent = target; }
+    }
+    requestAnimationFrame(step);
+  }
+
+  /* ============================================================
+     CUSTOM CURSOR
+     ============================================================ */
+  var cursorDot = document.querySelector('.cursor-dot');
+  var cursorRing = document.querySelector('.cursor-ring');
+  var mx = 0, my = 0, rx = 0, ry = 0;
+  if(window.matchMedia('(hover:hover)').matches){
+    document.addEventListener('mousemove', function(e){
+      mx = e.clientX; my = e.clientY;
+      cursorDot.style.left = mx + 'px';
+      cursorDot.style.top = my + 'px';
+    });
+    function ringLoop(){
+      rx += (mx - rx) * 0.16;
+      ry += (my - ry) * 0.16;
+      cursorRing.style.left = rx + 'px';
+      cursorRing.style.top = ry + 'px';
+      requestAnimationFrame(ringLoop);
+    }
+    ringLoop();
+    document.querySelectorAll('.g-item').forEach(function(el){
+      el.addEventListener('mouseenter', function(){ cursorRing.classList.add('view'); });
+      el.addEventListener('mouseleave', function(){ cursorRing.classList.remove('view'); });
+    });
+    document.addEventListener('mouseleave', function(){
+      cursorDot.style.opacity = '0';
+      cursorRing.style.opacity = '0';
+    });
+    document.addEventListener('mouseenter', function(){
+      cursorDot.style.opacity = '1';
+      cursorRing.style.opacity = '1';
+    });
+  }
+
+  /* ============================================================
+     REVIEWS: render + interactive form + localStorage
+     Structure kept flat (array of {name,rating,text,date}) so a
+     real backend can swap out loadReviews()/saveReviews() with
+     API calls without touching the render logic.
+     ============================================================ */
+  var seedReviews = [
+    {name:'Aanya Sharma', rating:5, text:'Absolutely amazing experience. Every photograph feels cinematic and emotional.', date:'Jul 2026'},
+    {name:'Marcus Webb', rating:5, text:'Elowen made our whole family relax in front of the camera. The gallery still gives me chills.', date:'Jun 2026'},
+    {name:'Priya Nair', rating:5, text:'Professional, warm, and completely unobtrusive on the day. Could not recommend more highly.', date:'May 2026'},
+    {name:'Tom Ellery', rating:4, text:'Beautiful, thoughtful images — delivery took a little longer than expected but worth the wait.', date:'Apr 2026'},
+    {name:'Freya Osei', rating:5, text:'Every single guest commented on how natural our photos looked. A true artist.', date:'Mar 2026'},
+    {name:'Callum Reid', rating:5, text:'From the first email to the final gallery, everything felt considered and calm.', date:'Feb 2026'}
+  ];
+
+  var STORAGE_KEY = 'elowen_marsh_reviews_v1';
+
+  function loadReviews(){
+    try{
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if(raw){ return JSON.parse(raw); }
+    }catch(e){ /* localStorage unavailable — fall back to seed only */ }
+    return [];
+  }
+  function saveReview(review){
+    try{
+      var existing = loadReviews();
+      existing.unshift(review);
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(existing));
+    }catch(e){ /* storage full or unavailable — review still renders this session */ }
+  }
+
+  var allReviews = seedReviews.concat(loadReviews());
+  var reviewsGrid = document.getElementById('reviewsGrid');
+
+  function starString(n){
+    return '★★★★★☆☆☆☆☆'.slice(5 - n, 10 - n);
+  }
+
+  function renderReviews(){
+    reviewsGrid.innerHTML = '';
+    // Show newest-first, cap the visible grid at 6 for a clean layout
+    allReviews.slice(0, 6).forEach(function(r){
+      var card = document.createElement('div');
+      card.className = 'review-card';
+      card.innerHTML =
+        '<div class="review-stars">' + starString(r.rating) + '</div>' +
+        '<p class="review-text">"' + escapeHTML(r.text) + '"</p>' +
+        '<div class="review-who">' +
+          '<div class="review-avatar"><div class="plate plate--bw"></div></div>' +
+          '<div><div class="review-name">' + escapeHTML(r.name) + '</div><div class="review-date">' + escapeHTML(r.date) + '</div></div>' +
+        '</div>';
+      reviewsGrid.appendChild(card);
+    });
+  }
+
+  function escapeHTML(str){
+    var div = document.createElement('div');
+    div.textContent = str;
+    return div.innerHTML;
+  }
+
+  function updateAverage(){
+    var total = allReviews.reduce(function(sum, r){ return sum + r.rating; }, 0);
+    var avg = allReviews.length ? (total / allReviews.length) : 0;
+    var baseCount = 127; // published baseline count for the studio
+    var displayCount = baseCount + loadReviews().length;
+    document.getElementById('avgRating').textContent = avg.toFixed(1);
+    document.getElementById('avgStars').textContent = starString(Math.round(avg));
+    document.getElementById('reviewCount').textContent = displayCount;
+  }
+
+  renderReviews();
+  updateAverage();
+
+  /* ---------------- Review form ---------------- */
+  var starPicker = document.getElementById('starPicker');
+  var starButtons = starPicker.querySelectorAll('button');
+  var starValueInput = document.getElementById('starValue');
+  var currentStars = 0;
+
+  function setStars(n, isHover){
+    starButtons.forEach(function(btn, i){
+      btn.classList.toggle('active', i < (isHover || n));
+    });
+  }
+  starButtons.forEach(function(btn, i){
+    btn.addEventListener('click', function(){
+      currentStars = i + 1;
+      starValueInput.value = currentStars;
+      setStars(currentStars);
+      document.getElementById('starError').textContent = '';
+    });
+    btn.addEventListener('mouseenter', function(){ setStars(currentStars, i + 1); });
+  });
+  starPicker.addEventListener('mouseleave', function(){ setStars(currentStars); });
+
+  var reviewForm = document.getElementById('reviewForm');
+  reviewForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('revName').value.trim();
+    var email = document.getElementById('revEmail').value.trim();
+    var text = document.getElementById('revText').value.trim();
+    var valid = true;
+
+    valid = validateField('fieldName', name.length > 0, 'Please enter your name.') && valid;
+    valid = validateField('fieldEmail', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), 'Please enter a valid email.') && valid;
+    valid = validateField('fieldText', text.length >= 10, 'Please write at least 10 characters.') && valid;
+
+    var starErrorEl = document.getElementById('starError');
+    if(currentStars < 1){
+      starErrorEl.textContent = 'Please select a star rating.';
+      valid = false;
+    } else {
+      starErrorEl.textContent = '';
+    }
+
+    if(!valid) return;
+
+    var newReview = {
+      name: name,
+      rating: currentStars,
+      text: text,
+      date: new Date().toLocaleDateString('en-GB', {month:'short', year:'numeric'})
+    };
+    saveReview(newReview);
+    allReviews = seedReviews.concat(loadReviews());
+    renderReviews();
+    updateAverage();
+
+    reviewForm.reset();
+    currentStars = 0;
+    setStars(0);
+
+    var msg = document.getElementById('reviewMsg');
+    msg.classList.add('show');
+    setTimeout(function(){ msg.classList.remove('show'); }, 5000);
+  });
+
+  function validateField(fieldId, isValid, message){
+    var field = document.getElementById(fieldId);
+    var errEl = field.querySelector('.field-error-msg');
+    field.classList.toggle('error', !isValid);
+    if(errEl){ errEl.textContent = isValid ? '' : message; }
+    return isValid;
+  }
+
+  /* ============================================================
+     BOOKING FORM
+     ============================================================ */
+  var bookingForm = document.getElementById('bookingForm');
+  bookingForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('bName').value.trim();
+    var email = document.getElementById('bEmail').value.trim();
+    var phone = document.getElementById('bPhone').value.trim();
+    var type = document.getElementById('bType').value;
+    var date = document.getElementById('bDate').value;
+    var location = document.getElementById('bLocation').value.trim();
+    var message = document.getElementById('bMessage').value.trim();
+    var valid = true;
+
+    valid = validateField('bFieldName', name.length > 0, 'Please enter your name.') && valid;
+    valid = validateField('bFieldEmail', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), 'Please enter a valid email.') && valid;
+    valid = validateField('bFieldPhone', phone.length >= 7, 'Please enter a valid phone number.') && valid;
+    valid = validateField('bFieldType', type.length > 0, 'Please select a service.') && valid;
+    valid = validateField('bFieldDate', date.length > 0, 'Please choose a preferred date.') && valid;
+    valid = validateField('bFieldLocation', location.length > 0, 'Please enter a location.') && valid;
+    valid = validateField('bFieldMessage', message.length >= 10, 'Please add a short message (10+ characters).') && valid;
+
+    if(!valid) return;
+
+    // Structured for a real backend: replace this block with a fetch()
+    // POST to your booking endpoint, e.g.:
+    // fetch('/api/bookings', {method:'POST', body: JSON.stringify({name,email,phone,type,date,location,message})})
+    bookingForm.reset();
+    var msg = document.getElementById('bookingMsg');
+    msg.classList.add('show');
+    setTimeout(function(){ msg.classList.remove('show'); }, 6000);
+  });
+
+  /* ============================================================
+     CONTACT FORM
+     ============================================================ */
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var email = document.getElementById('cEmail').value.trim();
+    var message = document.getElementById('cMessage').value.trim();
+    var valid = true;
+
+    valid = validateField('cFieldName', name.length > 0, 'Please enter your name.') && valid;
+    valid = validateField('cFieldEmail', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), 'Please enter a valid email.') && valid;
+    valid = validateField('cFieldMessage', message.length >= 5, 'Please add a short message.') && valid;
+
+    if(!valid) return;
+
+    contactForm.reset();
+    var msg = document.getElementById('contactMsg');
+    msg.classList.add('show');
+    setTimeout(function(){ msg.classList.remove('show'); }, 6000);
+  });
+
+  /* ============================================================
+     TESTIMONIALS CAROUSEL
+     ============================================================ */
+  var tTrack = document.getElementById('tTrack');
+  var tSlides = tTrack.querySelectorAll('.t-slide');
+  var tDotsWrap = document.getElementById('tDots');
+  var tIndex = 0;
+  var tTimer = null;
+
+  tSlides.forEach(function(_, i){
+    var dot = document.createElement('button');
+    dot.className = 't-dot' + (i === 0 ? ' active' : '');
+    dot.setAttribute('aria-label', 'Go to testimonial ' + (i + 1));
+    dot.addEventListener('click', function(){ goToSlide(i); resetAutoSlide(); });
+    tDotsWrap.appendChild(dot);
+  });
+  var tDots = tDotsWrap.querySelectorAll('.t-dot');
+
+  function goToSlide(i){
+    tIndex = (i + tSlides.length) % tSlides.length;
+    tTrack.style.transform = 'translateX(-' + (tIndex * 100) + '%)';
+    tDots.forEach(function(d, idx){ d.classList.toggle('active', idx === tIndex); });
+  }
+  document.getElementById('tNext').addEventListener('click', function(){ goToSlide(tIndex + 1); resetAutoSlide(); });
+  document.getElementById('tPrev').addEventListener('click', function(){ goToSlide(tIndex - 1); resetAutoSlide(); });
+
+  function startAutoSlide(){
+    tTimer = setInterval(function(){ goToSlide(tIndex + 1); }, 6000);
+  }
+  function resetAutoSlide(){
+    clearInterval(tTimer);
+    startAutoSlide();
+  }
+  startAutoSlide();
+
+  // Pause auto-slide when the carousel isn't visible
+  var carouselObserver = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){ resetAutoSlide(); }
+      else { clearInterval(tTimer); }
+    });
+  }, {threshold:0.3});
+  carouselObserver.observe(tTrack);
+
+})();
+</script>
+
+</body>
+</html>
